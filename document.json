@@ -1,0 +1,986 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "愛爾蘭國王與王后醫師學院行醫執照（都柏林，1866） / King and Queen's College of Physicians in Ireland, Medical Licence (Dublin, 1866) — Wellcome Collection, EPH++4:21",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "We, the President and Fellows of the King and Queen's College of Physicians in Ireland, having duly and deliberately examined ... in the principles and practice of medicine, and in the accessory sciences, and having found him well versed therein, do by these presents, grant him a license to practise in the Faculty of Physic and do hereby certify that he is a physician and licentiate in medicine of said college ... / King and Queen's College of Physicians in Ireland.",
+    "catalogue": "https://wellcomecollection.org/works/c58twtkf",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b28560735",
+    "manifest_sha256": "1ddb789675eb145d19996fa8ec312fbb12fda88d0c9d03e0a14503e893708527",
+    "institution": "Wellcome Collection",
+    "shelfmark": "EPH++4:21; b28560735",
+    "language": "en"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b28560735/canvases/B28560735.JP2",
+      "label": "1",
+      "image_sha256": "7e28bd2c1f013418fbe53f6cf5ad18a75a048dcebe8e3e075d9928bb519eb811",
+      "state": "reviewed",
+      "note": "Three engraved lines separated from the form by a horizontal rule. The flourishes around the blackletter line do not supply further text. Engraved opening formula and manuscript identity occupy three lines. The middle name and end of the qualification are faint in the parchment folds. Five lines of engraved text continue the formula. Capitalization and spelling have been checked against the engraver’s copy. Place and testimony are engraved. The manuscript completes the day, month and the last part of the year. No date is mechanically substituted. The president signs above the central seal. The president and recipient have the same surname but occupy different roles. Four manuscript entries beneath Censors. The pre-engraved V. P. occurs to the right of the first signature. The third entry is abbreviated and heavily flourished. Four ruled entries below Fellows. One crosses the right end of a line. Its ink changes density and apparent overlaps do not permit secure expansion into separate persons. Central red seal separate from both signature columns. The impressions are discontinuous around a heavily abraded ring. Compare the main image with the sampled annulus. Below the Censors is a separate serial-number entry. The numerals are written out. Below the Fellows column a manuscript name and underline precede an engraved office. The licentiate signature has a narrow descending s-shaped stroke in the middle name. The long descender crosses the edge of the lower oval. An ancillary oval below the signature bears a darker rim and a separate date in coloured ink. It does not replace the date written in the licence.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "King & Queen’s College of Physicians",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            697,
+            457,
+            4784,
+            1595
+          ],
+          "region": "heading-block"
+        },
+        {
+          "id": "p0001-r01-l002",
+          "text": "IN",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            697,
+            457,
+            4784,
+            1595
+          ],
+          "region": "heading-block"
+        },
+        {
+          "id": "p0001-r01-l003",
+          "text": "IRELAND.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            697,
+            457,
+            4784,
+            1595
+          ],
+          "region": "heading-block"
+        },
+        {
+          "id": "p0001-r02-l001",
+          "text": "We, the President and Fellows of the King and",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            718,
+            1572,
+            4809,
+            2435
+          ],
+          "region": "body-top-three-lines"
+        },
+        {
+          "id": "p0001-r02-l002",
+          "text": "Queen’s College of Physicians in Ireland, having duly and",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            718,
+            1572,
+            4809,
+            2435
+          ],
+          "region": "body-top-three-lines"
+        },
+        {
+          "id": "p0001-r02-l003",
+          "text": "deliberately examined John. Guinness Beatty, L.R.C S I",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 22,
+              "end": 27,
+              "reading": "John.",
+              "reason": "A dark terminal spot lies just above the guide dots.",
+              "candidates": [
+                "John"
+              ]
+            },
+            {
+              "start": 28,
+              "end": 36,
+              "reading": "Guinness",
+              "reason": "Very light joins within the surname element make the repeated strokes hard to count. Compare the signature at the foot.",
+              "candidates": [
+                "Guiness",
+                "Guinnes"
+              ]
+            },
+            {
+              "start": 45,
+              "end": 54,
+              "reading": "L.R.C S I",
+              "reason": "Ink after C is especially faint, including dot placement and the final two letters.",
+              "candidates": [
+                "L.R.C.S.I",
+                "L.R.C.S.I."
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "The handwritten postnominal is not expanded. Compare the separate signature at the foot.",
+          "source_region_bbox": [
+            718,
+            1572,
+            4809,
+            2435
+          ],
+          "region": "body-top-three-lines",
+          "table_cells": {
+            "recipient": "John. Guinness Beatty",
+            "postnominal": "L.R.C S I"
+          },
+          "source_segments": [
+            "deliberately examined",
+            "John. Guinness Beatty, L.R.C S I"
+          ]
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "in the Principles and Practice of Medicine, and in the",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            729,
+            2348,
+            4824,
+            3593
+          ],
+          "region": "body-bottom-five-lines"
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "accessory Sciences, and having found him well versed therein,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            729,
+            2348,
+            4824,
+            3593
+          ],
+          "region": "body-bottom-five-lines"
+        },
+        {
+          "id": "p0001-r03-l003",
+          "text": "do by these Presents, grant him a License to practise in the",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            729,
+            2348,
+            4824,
+            3593
+          ],
+          "region": "body-bottom-five-lines"
+        },
+        {
+          "id": "p0001-r03-l004",
+          "text": "Faculty of Physic, and do hereby certify that he is a Physician,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            729,
+            2348,
+            4824,
+            3593
+          ],
+          "region": "body-bottom-five-lines"
+        },
+        {
+          "id": "p0001-r03-l005",
+          "text": "and Licentiate in Medicine of said College.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            729,
+            2348,
+            4824,
+            3593
+          ],
+          "region": "body-bottom-five-lines"
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "In testimony whereof, we hereunto subscribe our Names",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            740,
+            3649,
+            4767,
+            4790
+          ],
+          "region": "second-paragraph-four-lines"
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "and affix our Common Seal, at the College Hall, in Dublin,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            740,
+            3649,
+            4767,
+            4790
+          ],
+          "region": "second-paragraph-four-lines"
+        },
+        {
+          "id": "p0001-r04-l003",
+          "text": "this thirty first day of August one thousand eight hundred and",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 12,
+              "end": 17,
+              "reading": "first",
+              "candidates": [],
+              "reason": "The s and crossed t are markedly faded beside the dark opening stroke."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            740,
+            3649,
+            4767,
+            4790
+          ],
+          "region": "second-paragraph-four-lines",
+          "source_segments": [
+            "this",
+            "thirty first",
+            "day of",
+            "August",
+            "one thousand eight hundred and"
+          ],
+          "table_cells": {
+            "day": "thirty first",
+            "month": "August",
+            "year_stem": "one thousand eight hundred and"
+          }
+        },
+        {
+          "id": "p0001-r04-l004",
+          "text": "Sixty Six",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 9,
+              "reading": "Sixty Six",
+              "candidates": [
+                "sixty Six",
+                "Sixty Six."
+              ],
+              "reason": "The first letter of each word is formed differently and the final x ends in a low ink point."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "The two initial s forms are taller than the other letters in the handwritten year.",
+          "source_region_bbox": [
+            740,
+            3649,
+            4767,
+            4790
+          ],
+          "region": "second-paragraph-four-lines",
+          "table_cells": {
+            "year_completion": "Sixty Six"
+          }
+        },
+        {
+          "id": "p0001-r05-l001",
+          "text": "Thos. E. Beatty President.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 6,
+              "end": 8,
+              "reading": "E.",
+              "reason": "Single looped middle initial in cursive.",
+              "candidates": [
+                "C."
+              ]
+            },
+            {
+              "start": 9,
+              "end": 15,
+              "reading": "Beatty",
+              "reason": "Small point at the end of the y may belong to a flourish.",
+              "candidates": [
+                "Beatty."
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 3,
+              "kind": "superscript",
+              "form": "s",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "A small dot lies below the raised s. A further faint dot at the right of the y is close to its return stroke.",
+          "source_region_bbox": [
+            1827,
+            4732,
+            4001,
+            5101
+          ],
+          "region": "center-line-above-roundel",
+          "table_cells": {
+            "signature": "Thos. E. Beatty",
+            "role": "President."
+          }
+        },
+        {
+          "id": "p0001-r06-l001",
+          "text": "Censors.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            768,
+            5004,
+            2364,
+            6181
+          ],
+          "region": "left-column"
+        },
+        {
+          "id": "p0001-r06-l002",
+          "text": "George Johnston V. P.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            768,
+            5004,
+            2364,
+            6181
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "George Johnston",
+            "office": "V. P."
+          }
+        },
+        {
+          "id": "p0001-r06-l003",
+          "text": "Henry Kennedy",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            768,
+            5004,
+            2364,
+            6181
+          ],
+          "region": "left-column"
+        },
+        {
+          "id": "p0001-r06-l004",
+          "text": "Rob: D: Lyons",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "Rob: D:",
+              "reason": "The crossed strokes before Lyons may conceal an abbreviated first name or a different middle initial.",
+              "candidates": [
+                "Rob: K:",
+                "Rob: R:",
+                "Robt D."
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "Third signature beneath Censors. No authority-based name expansion.",
+          "source_region_bbox": [
+            768,
+            5004,
+            2364,
+            6181
+          ],
+          "region": "left-column"
+        },
+        {
+          "id": "p0001-r06-l005",
+          "text": "T. W. Belcher",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "T.",
+              "candidates": [
+                "J."
+              ],
+              "reason": "The curled head and hooked descending stroke could also form a J."
+            },
+            {
+              "start": 6,
+              "end": 13,
+              "reading": "Belcher",
+              "candidates": [],
+              "reason": "The strokes after Be are pale. The tall second stem and the last hook are clearest in the channel contrast view."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            768,
+            5004,
+            2364,
+            6181
+          ],
+          "region": "left-column"
+        },
+        {
+          "id": "p0001-r07-l001",
+          "text": "Fellows.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            3239,
+            4968,
+            5239,
+            6127
+          ],
+          "region": "right-column"
+        },
+        {
+          "id": "p0001-r07-l002",
+          "text": "Wm. C. Beatty",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 4,
+              "end": 6,
+              "reading": "C.",
+              "candidates": [
+                "L.",
+                "J."
+              ],
+              "reason": "The tall loop and low cross stroke may form another capital."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 1,
+              "kind": "superscript",
+              "form": "m",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "A dot beneath the small m. The next initial curls back below the dotted line.",
+          "source_region_bbox": [
+            3239,
+            4968,
+            5239,
+            6127
+          ],
+          "region": "right-column"
+        },
+        {
+          "id": "p0001-r07-l003",
+          "text": "W. M. Burke.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "W. M.",
+              "candidates": [
+                "H. M.",
+                "Wm."
+              ],
+              "reason": "Broad, linked capitals run into the stem of the B."
+            },
+            {
+              "start": 6,
+              "end": 12,
+              "reading": "Burke.",
+              "candidates": [
+                "Burke",
+                "Burke,"
+              ],
+              "reason": "A pale diagonal crosses the last part of the surname."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            3239,
+            4968,
+            5239,
+            6127
+          ],
+          "region": "right-column"
+        },
+        {
+          "id": "p0001-r07-l004",
+          "text": "Benj G□otte □ Smith",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reading": "Benj",
+              "reason": "An apparent abbreviation dot may belong to another stroke.",
+              "candidates": [
+                "Benj."
+              ]
+            },
+            {
+              "start": 5,
+              "end": 11,
+              "reading": "G□otte",
+              "reason": "The short visible sequence between the overlapping loops and heavy ink is tentative.",
+              "candidates": [
+                "G□atte",
+                "G□"
+              ]
+            },
+            {
+              "start": 14,
+              "end": 19,
+              "reading": "Smith",
+              "reason": "Only fragments of the far-right extension, including the curved initial and ending cross stroke, survive.",
+              "candidates": [
+                "□mith"
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 6,
+              "reason": "A large B with descending j and G-like stroke precedes superimposed strokes. Farther along a tall form, paired crossing strokes, and a faint extension beyond the dotted line are visible. Two interrupted stretches cannot be counted or confidently split into names.",
+              "extent": "unknown"
+            },
+            {
+              "offset": 12,
+              "reason": "A large B with descending j and G-like stroke precedes superimposed strokes. Farther along a tall form, paired crossing strokes, and a faint extension beyond the dotted line are visible. Two interrupted stretches cannot be counted or confidently split into names.",
+              "extent": "unknown"
+            }
+          ],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "One physical line, including a very faint extension beyond the end of the ruled space. No assumption about how many people signed this line.",
+          "source_region_bbox": [
+            3239,
+            4968,
+            5239,
+            6127
+          ],
+          "region": "right-column"
+        },
+        {
+          "id": "p0001-r07-l005",
+          "text": "William Stokes",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            3239,
+            4968,
+            5239,
+            6127
+          ],
+          "region": "right-column"
+        },
+        {
+          "id": "p0001-r08-l001",
+          "text": "□ REGINÆ □ HIBERNIA □",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 2,
+              "end": 8,
+              "reading": "REGINÆ",
+              "candidates": [
+                "REGINAE",
+                "REGIN□"
+              ],
+              "reason": "The final strokes overlap a worn diagonal. The end may be separate letters."
+            },
+            {
+              "start": 11,
+              "end": 19,
+              "reading": "HIBERNIA",
+              "candidates": [
+                "HIBERNIÆ",
+                "HIBERNI□"
+              ],
+              "reason": "The final sequence is faint and runs into the vertical split."
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "Abrasions and weak relief interrupt the rim lettering. The extent of the inscription cannot be counted."
+            },
+            {
+              "offset": 9,
+              "extent": "unknown",
+              "reason": "Abrasions and weak relief interrupt the rim lettering. The extent of the inscription cannot be counted."
+            },
+            {
+              "offset": 20,
+              "extent": "unknown",
+              "reason": "Abrasions and weak relief interrupt the rim lettering. The extent of the inscription cannot be counted."
+            }
+          ],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Provisional seal fragments only. The leading and trailing gaps on the opened arc can be parts of one worn portion of the circular legend.",
+          "source_region_bbox": [
+            2299,
+            5093,
+            3258,
+            6052
+          ],
+          "region": "red-roundel"
+        },
+        {
+          "id": "p0001-r09-l001",
+          "text": "Number Nine hundred & fifteen",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            761,
+            6062,
+            2786,
+            6388
+          ],
+          "region": "lower-left",
+          "table_cells": {
+            "number_as_written": "Nine hundred & fifteen"
+          }
+        },
+        {
+          "id": "p0001-r10-l001",
+          "text": "Lombe Atthill Registrar.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "Lombe",
+              "candidates": [],
+              "reason": "Several joined downstrokes and the open final loop are difficult to divide."
+            },
+            {
+              "start": 6,
+              "end": 13,
+              "reading": "Atthill",
+              "candidates": [
+                "Athill"
+              ],
+              "reason": "The central stems of the surname intersect and the right end reaches a crease."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2981,
+            6005,
+            4809,
+            6435
+          ],
+          "region": "lower-right",
+          "table_cells": {
+            "signature": "Lombe Atthill",
+            "office": "Registrar."
+          }
+        },
+        {
+          "id": "p0001-r11-l001",
+          "text": "Signature of Licentiate. John. Guinneſs Beatty",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 25,
+              "end": 30,
+              "reading": "John.",
+              "reason": "A point is visible before the middle name beside a dotted guide.",
+              "candidates": [
+                "John"
+              ]
+            },
+            {
+              "start": 31,
+              "end": 39,
+              "reading": "Guinneſs",
+              "reason": "The last two connected pen forms may instead be read as a conventional double s.",
+              "candidates": [
+                "Guinness",
+                "Guinnes"
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "ſ",
+              "kind": "letter-form",
+              "position": "descending pen stroke before final s",
+              "after": 38,
+              "certainty": "uncertain",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The middle name ends with a markedly extended descending stroke joined to a short final curve.",
+          "source_region_bbox": [
+            1358,
+            6283,
+            3973,
+            6628
+          ],
+          "region": "bottom-line",
+          "table_cells": {
+            "signature": "John. Guinneſs Beatty"
+          }
+        },
+        {
+          "id": "p0001-r12-l001",
+          "text": "BRANCH MEDICAL C□",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 6,
+              "reading": "BRANCH",
+              "reason": "The first two letters are much darker than the end of the word.",
+              "candidates": []
+            },
+            {
+              "start": 7,
+              "end": 14,
+              "reading": "MEDICAL",
+              "reason": "An impression at the paper fold obscures the middle of the legend.",
+              "candidates": []
+            },
+            {
+              "start": 15,
+              "end": 17,
+              "reading": "C□",
+              "reason": "The ending could be COUNCIL, but the remaining individual letters are not reliably separable.",
+              "candidates": [
+                "COUNCIL"
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 16,
+              "reason": "Dark letters on the left and top continue past a central fold. The remainder of the right arc is too faint for secure completion.",
+              "extent": "unknown"
+            }
+          ],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Upper arc of the black stamp.",
+          "source_region_bbox": [
+            2517,
+            6505,
+            3444,
+            7042
+          ],
+          "region": "oval-at-foot"
+        },
+        {
+          "id": "p0001-r12-l002",
+          "text": "11/12/66",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Purple handwritten date inside the oval.",
+          "source_region_bbox": [
+            2517,
+            6505,
+            3444,
+            7042
+          ],
+          "region": "oval-at-foot"
+        },
+        {
+          "id": "p0001-r12-l003",
+          "text": "IRELAND",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "IRELAND",
+              "candidates": [
+                "IRELA□D"
+              ],
+              "reason": "The fold and purple stroke cross the middle, and only a faint trace of the penultimate letter remains."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Lower arc.",
+          "source_region_bbox": [
+            2517,
+            6505,
+            3444,
+            7042
+          ],
+          "region": "oval-at-foot"
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25220428",
+  "concept_doi": "10.5281/zenodo.25220427"
+}

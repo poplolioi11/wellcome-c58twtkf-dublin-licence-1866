@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "愛爾蘭國王與王后醫師學院行醫執照（都柏林，1866） / King and Queen's College of Physicians in Ireland, Medical Licence (Dublin, 1866) — Wellcome Collection, EPH++4:21",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "The King and Queen’s College of Physicians in Ireland issued this Dublin medical licence on 31 August 1866 to John Guinness Beatty, as identified in the catalogue. Held by Wellcome Collection (EPH++4:21), it records the scope of examination, the grant of a licence, officers’ signatures and the written licence number. It documents the certification of physicians in nineteenth-century Ireland. The transcription covers the single digitised face in 33 units. Diplomatic and reading-order TXT, JSON, TEI XML and annotation TSV link the text to the source through shared identifiers. Both AI readings were checked against the image. Uncertain readings are marked. No expert review has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "醫療職業",
+    "Medical Professions",
+    "歷史文書",
+    "Historical Documents",
+    "數位人文",
+    "Digital Humanities",
+    "愛爾蘭醫學史",
+    "Irish Medical History",
+    "行醫執照",
+    "Medical Licensing",
+    "醫學教育",
+    "Medical Education",
+    "醫師資格",
+    "Medical Qualifications",
+    "專業學會",
+    "Professional Societies",
+    "都柏林",
+    "Dublin",
+    "醫師",
+    "Physicians"
+  ],
+  "doi": "10.5281/zenodo.25220428",
+  "url": "https://doi.org/10.5281/zenodo.25220428"
+}
